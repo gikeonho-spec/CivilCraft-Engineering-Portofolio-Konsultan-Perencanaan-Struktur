@@ -1,0 +1,636 @@
+<!-- CIVILCRAFT ENGINEERING - WORDPRESS CUSTOM HTML (TEMA COKLAT PROFESIONAL) -->
+<div id="civilcraft-brown-wrapper" class="bg-stone-50 text-stone-900 font-sans antialiased flex flex-col min-h-screen selection:bg-amber-700 selection:text-white">
+  <!-- Tailwind CSS & Google Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    #civilcraft-brown-wrapper {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    #civilcraft-brown-wrapper h1,
+    #civilcraft-brown-wrapper h2,
+    #civilcraft-brown-wrapper h3,
+    #civilcraft-brown-wrapper .cc-display {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+    .cc-earth-stripe {
+      background: repeating-linear-gradient(
+        -45deg,
+        #B45309,
+        #B45309 12px,
+        #451A03 12px,
+        #451A03 24px
+      );
+    }
+    .cc-page-section {
+      animation: ccFadeIn 0.28s ease-out forwards;
+    }
+    @keyframes ccFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <!-- Top Strip Identitas & Kredibilitas -->
+  <div class="bg-stone-950 text-amber-100/80 text-xs py-2 border-b border-amber-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5 text-amber-400 font-semibold">
+          <i class="fa-solid fa-compass-drafting"></i> CivilCraft Engineering • Perencanaan Struktur, BIM/CAD & RAB
+        </span>
+        <span class="hidden md:inline text-stone-700">|</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-amber-100/80">
+          <i class="fa-solid fa-shield-halved text-amber-400"></i> Standar SNI & Konsultasi Teknis
+        </span>
+      </div>
+      <div class="text-amber-200/80 text-[11px]">
+        <span>Almaghfira Regitha Ayudhya • NIM: 2511102443193 • Kelas R1</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar Utama Coklat Espresso & Amber -->
+  <header class="sticky top-0 z-40 bg-stone-900 text-white shadow-lg border-b-4 border-amber-600">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo Brand CivilCraft -->
+        <a href="#home" onclick="ccGo('home'); return false;" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 bg-amber-600 text-white rounded-xl flex items-center justify-center cc-display font-extrabold text-xl shadow-md shadow-amber-900/50 group-hover:scale-105 transition-transform">
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-1">
+              <span class="cc-display font-bold text-xl sm:text-2xl tracking-tight text-white">Civil</span>
+              <span class="cc-display font-bold text-xl sm:text-2xl tracking-tight text-amber-400">Craft</span>
+            </div>
+            <p class="text-[11px] text-amber-200/70 tracking-wide uppercase font-medium -mt-1">Structural & Engineering Services</p>
+          </div>
+        </a>
+
+        <!-- Navigasi Desktop -->
+        <nav class="hidden lg:flex items-center gap-1">
+          <button onclick="ccGo('home')" data-ccnav="home" class="cc-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-bold bg-amber-600 text-white transition-all">
+            <i class="fa-solid fa-house mr-1.5"></i>Home
+          </button>
+          <button onclick="ccGo('tentang')" data-ccnav="tentang" class="cc-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 hover:text-amber-400 transition-all">
+            <i class="fa-solid fa-user-tie mr-1.5"></i>Tentang Saya
+          </button>
+          <button onclick="ccGo('layanan')" data-ccnav="layanan" class="cc-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 hover:text-amber-400 transition-all">
+            <i class="fa-solid fa-briefcase mr-1.5"></i>Layanan
+          </button>
+          <button onclick="ccGo('portofolio')" data-ccnav="portofolio" class="cc-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 hover:text-amber-400 transition-all">
+            <i class="fa-solid fa-folder-open mr-1.5"></i>Portofolio Proyek
+          </button>
+          <button onclick="ccGo('artikel')" data-ccnav="artikel" class="cc-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 hover:text-amber-400 transition-all">
+            <i class="fa-solid fa-newspaper mr-1.5"></i>Artikel
+          </button>
+          <button onclick="ccGo('kontak')" data-ccnav="kontak" class="cc-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 hover:text-amber-400 transition-all">
+            <i class="fa-solid fa-envelope mr-1.5"></i>Kontak
+          </button>
+        </nav>
+
+        <!-- Tombol Konsultasi & Hamburger Mobile -->
+        <div class="flex items-center gap-2.5">
+          <button onclick="ccGo('kontak')" class="hidden sm:inline-flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm px-4 py-2.5 rounded-xl shadow-md transition-all">
+            <i class="fa-solid fa-comments"></i>
+            <span>Konsultasi Proyek</span>
+          </button>
+          <button onclick="ccToggleMobile()" class="lg:hidden p-2.5 rounded-xl bg-stone-800 text-amber-400 hover:bg-stone-700" aria-label="Menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigasi Mobile -->
+    <div id="cc-mobile-menu" class="hidden lg:hidden bg-stone-900 border-t border-stone-800 px-4 pt-3 pb-5 space-y-1.5">
+      <button onclick="ccGo('home'); ccToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-bold bg-amber-600 text-white flex items-center gap-3">
+        <i class="fa-solid fa-house w-5"></i> Home (Beranda)
+      </button>
+      <button onclick="ccGo('tentang'); ccToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 flex items-center gap-3">
+        <i class="fa-solid fa-user-tie w-5 text-amber-400"></i> Tentang Saya
+      </button>
+      <button onclick="ccGo('layanan'); ccToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 flex items-center gap-3">
+        <i class="fa-solid fa-briefcase w-5 text-amber-400"></i> Layanan Konsultasi
+      </button>
+      <button onclick="ccGo('portofolio'); ccToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 flex items-center gap-3">
+        <i class="fa-solid fa-folder-open w-5 text-amber-400"></i> Portofolio Proyek
+      </button>
+      <button onclick="ccGo('artikel'); ccToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 flex items-center gap-3">
+        <i class="fa-solid fa-newspaper w-5 text-amber-400"></i> Artikel & Wawasan
+      </button>
+      <button onclick="ccGo('kontak'); ccToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 flex items-center gap-3">
+        <i class="fa-solid fa-envelope w-5 text-amber-400"></i> Kontak & Penawaran
+      </button>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main class="flex-grow">
+
+    <!-- 1. HOME (BERANDA) -->
+    <section id="cc-page-home" class="cc-page-section">
+      <!-- Hero Section -->
+      <div class="relative bg-gradient-to-br from-stone-950 via-stone-900 to-amber-950 text-white overflow-hidden">
+        <div class="absolute inset-0 z-0">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=80" alt="Perencanaan Struktur & Konstruksi" class="w-full h-full object-cover opacity-20">
+          <div class="absolute inset-0 bg-gradient-to-r from-stone-950 via-stone-900/95 to-amber-950/80"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-500/40 text-amber-300 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold">
+                <i class="fa-solid fa-drafting-compass text-amber-400"></i>
+                <span>CIVILCRAFT ENGINEERING • PORTOFOLIO & KONSULTAN STRUKTUR</span>
+              </div>
+              <h1 class="cc-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                Analisis Struktur, BIM/CAD & RAB <span class="text-amber-400">Presisi & Terukur</span>
+              </h1>
+              <p class="text-stone-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Portofolio profesional dan layanan konsultasi perencanaan Teknik Sipil untuk pemilik rumah, kontraktor, developer properti, serta wawasan teknis berbasis standar SNI.
+              </p>
+              <div class="flex flex-wrap gap-4 pt-2">
+                <button onclick="ccGo('portofolio')" class="bg-amber-600 hover:bg-amber-500 text-white font-extrabold px-6 py-4 rounded-xl shadow-lg shadow-amber-950/50 transition-all flex items-center gap-2.5 text-sm sm:text-base">
+                  <i class="fa-solid fa-building-circle-check"></i>
+                  <span>Lihat Portofolio Proyek</span>
+                </button>
+                <button onclick="ccGo('layanan')" class="bg-stone-800 hover:bg-stone-700 border border-stone-600 text-amber-100 font-bold px-6 py-4 rounded-xl transition-all flex items-center gap-2.5 text-sm sm:text-base">
+                  <i class="fa-solid fa-clipboard-list text-amber-400"></i>
+                  <span>Jelajahi Layanan</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Kartu Ringkasan Layanan & Proyek -->
+            <div class="lg:col-span-5">
+              <div class="bg-stone-900/90 backdrop-blur-md border-2 border-amber-900/70 rounded-2xl p-6 shadow-2xl">
+                <div class="h-2.5 w-full cc-earth-stripe rounded-full mb-5"></div>
+                <div class="flex items-center justify-between mb-4">
+                  <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Layanan Perencanaan</span>
+                  <span class="bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold px-2.5 py-1 rounded-full">Siap Kolaborasi</span>
+                </div>
+                <h3 class="cc-display text-xl font-bold text-white mb-4">Fokus Keahlian Utama</h3>
+                <div class="space-y-3">
+                  <div class="bg-stone-950/90 p-3.5 rounded-xl border border-stone-800">
+                    <p class="text-sm font-bold text-amber-300"><i class="fa-solid fa-cubes mr-2 text-amber-500"></i>Desain & Analisis Struktur</p>
+                    <p class="text-xs text-stone-400 mt-1">Struktur beton bertulang & baja sesuai kaidah SNI.</p>
+                  </div>
+                  <div class="bg-stone-950/90 p-3.5 rounded-xl border border-stone-800">
+                    <p class="text-sm font-bold text-amber-300"><i class="fa-solid fa-pen-ruler mr-2 text-amber-500"></i>DED, As-Built Drawing & BIM/CAD</p>
+                    <p class="text-xs text-stone-400 mt-1">Gambar kerja 2D/3D detail untuk pelaksanaan lapangan.</p>
+                  </div>
+                  <div class="bg-stone-950/90 p-3.5 rounded-xl border border-stone-800">
+                    <p class="text-sm font-bold text-amber-300"><i class="fa-solid fa-calculator mr-2 text-amber-500"></i>Perhitungan RAB & Time Schedule</p>
+                    <p class="text-xs text-stone-400 mt-1">Estimasi volume, anggaran biaya, & jadwal kerja proyek.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Proyek Unggulan & Testimoni di Home -->
+      <div class="py-16 bg-white border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-amber-800 bg-amber-100 px-3 py-1 rounded-full">Studi Kasus Unggulan</span>
+              <h2 class="cc-display text-2xl sm:text-3xl font-extrabold text-stone-900 mt-3">Kilasan 3 Proyek Pilihan</h2>
+            </div>
+            <button onclick="ccGo('portofolio')" class="inline-flex items-center gap-2 text-sm font-bold text-amber-800 hover:text-amber-600 transition-colors">
+              <span>Lihat Semua Portofolio</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+          <div id="cc-home-portfolio" class="grid md:grid-cols-3 gap-8"></div>
+
+          <!-- Testimoni Singkat -->
+          <div class="mt-14 bg-amber-50/70 border border-amber-200 rounded-2xl p-6 sm:p-8 grid md:grid-cols-2 gap-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-800">Testimoni Klien & Rekan Kerja</span>
+              <p class="text-sm sm:text-base text-stone-700 italic mt-2">"Gambar DED dan perhitungan struktur sangat rapi, jelas dibaca tim pelaksana di lapangan, serta memudahkan penyusunan RAB proyek."</p>
+              <p class="text-xs font-bold text-stone-900 mt-2">— Kontraktor & Pelaksana Proyek Residensial</p>
+            </div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-800">Komitmen Kualitas</span>
+              <p class="text-sm sm:text-base text-stone-700 italic mt-2">"Komunikasi teknis responsif, solutif terhadap kendala di lapangan, dan mengutamakan ketepatan dokumen perencanaan."</p>
+              <p class="text-xs font-bold text-stone-900 mt-2">— Mitra Perencanaan & Pemilik Proyek</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TENTANG SAYA -->
+    <section id="cc-page-tentang" class="cc-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="bg-stone-900 text-white rounded-3xl p-8 sm:p-10 relative overflow-hidden">
+          <div class="h-2 w-full cc-earth-stripe absolute top-0 left-0"></div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Profil & Kredibilitas Teknis</span>
+          <h1 class="cc-display text-3xl sm:text-4xl font-extrabold mt-2">Tentang Almaghfira Regitha Ayudhya</h1>
+          <p class="text-stone-300 text-sm sm:text-base mt-3 max-w-3xl leading-relaxed">
+            Praktisi dan perencana Teknik Sipil (NIM: 2511102443193, Kelas R1) yang berfokus pada analisis struktur bangunan, penyusunan gambar kerja CAD/BIM, perhitungan RAB, serta pengawasan teknis konstruksi.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white border border-stone-200 rounded-2xl p-7 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-amber-700 text-white flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h2 class="cc-display text-xl font-bold text-stone-900 mb-3">Latar Belakang & Fokus</h2>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              Berpengalaman menyusun perencanaan struktur gedung dan infrastruktur, gambar kerja DED/as-built drawing, serta estimasi anggaran biaya proyek secara terstruktur.
+            </p>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-7 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-amber-700 text-white flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h2 class="cc-display text-xl font-bold text-stone-900 mb-3">Penguasaan Software</h2>
+            <ul class="space-y-2 text-sm text-stone-600">
+              <li><strong class="text-stone-900">Analisis Struktur:</strong> SAP2000 & ETABS</li>
+              <li><strong class="text-stone-900">Gambar Kerja & BIM:</strong> AutoCAD, Revit & SketchUp</li>
+              <li><strong class="text-stone-900">Perhitungan & Jadwal:</strong> Microsoft Excel Teknik</li>
+            </ul>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-7 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-amber-700 text-white flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-certificate"></i>
+            </div>
+            <h2 class="cc-display text-xl font-bold text-stone-900 mb-3">Sertifikasi & Standar</h2>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              Mengacu pada standar peraturan dan SNI konstruksi terkini, mendukung kelengkapan dokumen teknis perencanaan maupun perizinan PBG/SLF.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LAYANAN -->
+    <section id="cc-page-layanan" class="cc-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="bg-stone-900 text-white rounded-3xl p-8 sm:p-10 relative overflow-hidden">
+          <div class="h-2 w-full cc-earth-stripe absolute top-0 left-0"></div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Ruang Lingkup Jasa Perencanaan</span>
+          <h1 class="cc-display text-3xl sm:text-4xl font-extrabold mt-2">Layanan Konsultasi & Perencanaan Sipil</h1>
+          <p class="text-stone-300 text-sm sm:text-base mt-2 max-w-3xl">Solusi teknis untuk kebutuhan desain struktur, gambar kerja, perhitungan RAB, hingga dokumen pendukung perizinan.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white border border-stone-200 rounded-2xl p-7 shadow-sm hover:border-amber-600 transition-all">
+            <span class="text-xs font-extrabold uppercase text-amber-800 bg-amber-100 px-3 py-1 rounded-full">Layanan 01</span>
+            <h2 class="cc-display text-xl font-bold text-stone-900 mt-4 mb-3">Desain & Analisis Struktur</h2>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              Pemodelan dan analisis struktur beton bertulang maupun baja (pondasi, kolom, balok, pelat, rangka atap) dengan evaluasi beban gravitasi dan lateral sesuai SNI.
+            </p>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-7 shadow-sm hover:border-amber-600 transition-all">
+            <span class="text-xs font-extrabold uppercase text-amber-800 bg-amber-100 px-3 py-1 rounded-full">Layanan 02</span>
+            <h2 class="cc-display text-xl font-bold text-stone-900 mt-4 mb-3">Pembuatan DED & As-Built Drawing</h2>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              Penyusunan Detailed Engineering Design (DED), gambar kerja 2D/3D CAD & BIM, serta penyesuaian gambar terbangun (<em>as-built drawing</em>) sesuai kondisi proyek.
+            </p>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-7 shadow-sm hover:border-amber-600 transition-all">
+            <span class="text-xs font-extrabold uppercase text-amber-800 bg-amber-100 px-3 py-1 rounded-full">Layanan 03</span>
+            <h2 class="cc-display text-xl font-bold text-stone-900 mt-4 mb-3">RAB, Time Schedule & PBG/SLF</h2>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              Perhitungan volume pekerjaan, Rencana Anggaran Biaya (RAB), kurva S / <em>time schedule</em>, serta dukungan teknis untuk keperluan perizinan PBG/SLF.
+            </p>
+          </div>
+        </div>
+
+        <!-- Alur Kerja -->
+        <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-7">
+          <h3 class="cc-display text-xl font-bold text-stone-900 mb-5">Alur Kerja Sama Perencanaan</h3>
+          <div class="grid sm:grid-cols-4 gap-4 text-sm">
+            <div class="bg-white p-4 rounded-xl border border-amber-200/80">
+              <strong class="text-amber-800 block mb-1">1. Konsultasi & Brief</strong>
+              <span class="text-stone-600">Diskusi kebutuhan proyek, data lahan, dan target waktu.</span>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-amber-200/80">
+              <strong class="text-amber-800 block mb-1">2. Penawaran & Lingkup</strong>
+              <span class="text-stone-600">Penetapan ruang lingkup kerja, estimasi biaya, dan jadwal.</span>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-amber-200/80">
+              <strong class="text-amber-800 block mb-1">3. Analisis & Drafting</strong>
+              <span class="text-stone-600">Proses pemodelan struktur, gambar kerja, dan RAB + revisi.</span>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-amber-200/80">
+              <strong class="text-amber-800 block mb-1">4. Serah Terima</strong>
+              <span class="text-stone-600">Penyerahan dokumen final & pendampingan klarifikasi teknis.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PORTOFOLIO PROYEK -->
+    <section id="cc-page-portofolio" class="cc-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-stone-900 text-white rounded-3xl p-8 sm:p-10 mb-8 relative overflow-hidden">
+          <div class="h-2 w-full cc-earth-stripe absolute top-0 left-0"></div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Studi Kasus & Dokumentasi Teknis</span>
+          <h1 class="cc-display text-3xl sm:text-4xl font-extrabold mt-2">Portofolio Proyek</h1>
+          <p class="text-stone-300 text-sm sm:text-base mt-2">Filter berdasarkan kategori proyek dan klik studi kasus untuk melihat tantangan serta solusi teknis.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-8">
+          <button onclick="ccFilterPortfolio('Semua')" data-ccpcat="Semua" class="cc-pcat-btn px-4 py-2 rounded-xl text-sm font-bold bg-amber-700 text-white">Semua Proyek</button>
+          <button onclick="ccFilterPortfolio('Gedung & Residensial')" data-ccpcat="Gedung & Residensial" class="cc-pcat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-50 hover:text-amber-900">Gedung & Residensial</button>
+          <button onclick="ccFilterPortfolio('Infrastruktur & Jalan')" data-ccpcat="Infrastruktur & Jalan" class="cc-pcat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-50 hover:text-amber-900">Infrastruktur & Jalan</button>
+        </div>
+
+        <div id="cc-portfolio-grid" class="grid md:grid-cols-3 gap-8"></div>
+      </div>
+    </section>
+
+    <!-- 5. ARTIKEL & WAWASAN -->
+    <section id="cc-page-artikel" class="cc-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-stone-900 text-white rounded-3xl p-8 sm:p-10 mb-8 relative overflow-hidden">
+          <div class="h-2 w-full cc-earth-stripe absolute top-0 left-0"></div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Blog Teknik Sipil</span>
+          <h1 class="cc-display text-3xl sm:text-4xl font-extrabold mt-2">Artikel & Wawasan Konstruksi</h1>
+          <p class="text-stone-300 text-sm sm:text-base mt-2">Catatan teknis seputar Struktur & Material, Manajemen Konstruksi & RAB, serta Info Lapangan.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-8">
+          <button onclick="ccFilterArtikel('Semua')" data-ccacat="Semua" class="cc-acat-btn px-4 py-2 rounded-xl text-sm font-bold bg-amber-700 text-white">Semua Kategori</button>
+          <button onclick="ccFilterArtikel('Struktur & Material')" data-ccacat="Struktur & Material" class="cc-acat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-50 hover:text-amber-900">Struktur & Material</button>
+          <button onclick="ccFilterArtikel('Manajemen Konstruksi & RAB')" data-ccacat="Manajemen Konstruksi & RAB" class="cc-acat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-50 hover:text-amber-900">Manajemen Konstruksi & RAB</button>
+          <button onclick="ccFilterArtikel('Info Lapangan')" data-ccacat="Info Lapangan" class="cc-acat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-50 hover:text-amber-900">Info Lapangan</button>
+        </div>
+
+        <div id="cc-artikel-grid" class="grid md:grid-cols-3 gap-8"></div>
+      </div>
+    </section>
+
+    <!-- 6. KONTAK -->
+    <section id="cc-page-kontak" class="cc-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-5 bg-stone-900 text-white rounded-3xl p-8 space-y-6">
+            <div class="h-2 w-full cc-earth-stripe rounded-full"></div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Konsultasi & Penawaran</span>
+            <h1 class="cc-display text-3xl font-extrabold">Hubungi CivilCraft</h1>
+            <p class="text-stone-300 text-sm leading-relaxed">
+              Sampaikan kebutuhan desain struktur, gambar kerja DED/BIM, atau perhitungan RAB proyek Anda melalui formulir di samping.
+            </p>
+            <div class="space-y-4 text-sm">
+              <div class="flex items-center gap-3 bg-stone-950/80 p-3.5 rounded-xl border border-stone-800">
+                <i class="fa-solid fa-envelope text-amber-400 text-lg"></i>
+                <span>civilcraft.engineering@email.com</span>
+              </div>
+              <div class="flex items-center gap-3 bg-stone-950/80 p-3.5 rounded-xl border border-stone-800">
+                <i class="fa-solid fa-phone text-amber-400 text-lg"></i>
+                <span>+62 812-3456-7890</span>
+              </div>
+              <div class="flex items-center gap-4 pt-2 text-amber-200">
+                <a href="#kontak" class="hover:text-amber-400" aria-label="LinkedIn"><i class="fa-brands fa-linkedin text-xl"></i></a>
+                <a href="#kontak" class="hover:text-amber-400" aria-label="Instagram"><i class="fa-brands fa-instagram text-xl"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-white border border-stone-200 rounded-3xl p-8 shadow-sm">
+            <h2 class="cc-display text-2xl font-bold text-stone-900 mb-5">Formulir Permintaan Penawaran / Konsultasi</h2>
+            <form onsubmit="ccSendMessage(event)" class="space-y-4">
+              <div>
+                <label class="block text-xs font-bold uppercase text-stone-700 mb-1.5">Nama Lengkap / Instansi</label>
+                <input type="text" required placeholder="Nama Anda atau nama perusahaan" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-amber-600">
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-stone-700 mb-1.5">Email</label>
+                <input type="email" required placeholder="nama@email.com" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-amber-600">
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-stone-700 mb-1.5">Kebutuhan Layanan & Brief Proyek</label>
+                <textarea rows="4" required placeholder="Jelaskan jenis proyek (rumah/gedung/jalan), layanan yang dibutuhkan, dan lokasi..." class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-amber-600"></textarea>
+              </div>
+              <button type="submit" class="bg-amber-700 hover:bg-amber-600 text-white font-extrabold px-6 py-3.5 rounded-xl shadow-md transition-all text-sm">
+                <i class="fa-solid fa-paper-plane mr-2"></i>Kirim Permintaan
+              </button>
+              <p id="cc-contact-success" class="hidden text-amber-800 font-semibold text-sm pt-2">
+                <i class="fa-solid fa-circle-check mr-1"></i> Permintaan konsultasi berhasil dikirim. Terima kasih telah menghubungi CivilCraft Engineering!
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Studi Kasus / Baca Artikel -->
+  <div id="cc-modal" onclick="if(event.target===this) ccCloseModal()" class="hidden fixed inset-0 z-50 bg-stone-950/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border-t-4 border-amber-600 max-h-[85vh] overflow-y-auto relative">
+      <button onclick="ccCloseModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold">✕</button>
+      <span id="cc-modal-badge" class="inline-block bg-amber-100 text-amber-900 text-xs font-extrabold px-3 py-1 rounded-full mb-3"></span>
+      <h3 id="cc-modal-title" class="cc-display text-2xl font-bold text-stone-900 mb-4"></h3>
+      <div id="cc-modal-content" class="text-sm sm:text-base text-stone-700 space-y-3 leading-relaxed"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-stone-950 text-stone-400 py-8 border-t border-stone-800 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+      <div>
+        <strong class="text-white text-sm">CivilCraft Engineering</strong> — Portofolio & Konsultan Perencanaan Struktur • Almaghfira Regitha Ayudhya.
+      </div>
+      <div class="flex flex-wrap gap-4">
+        <button onclick="ccGo('home')" class="hover:text-amber-400">Home</button>
+        <button onclick="ccGo('tentang')" class="hover:text-amber-400">Tentang Saya</button>
+        <button onclick="ccGo('layanan')" class="hover:text-amber-400">Layanan</button>
+        <button onclick="ccGo('portofolio')" class="hover:text-amber-400">Portofolio</button>
+        <button onclick="ccGo('artikel')" class="hover:text-amber-400">Artikel</button>
+        <button onclick="ccGo('kontak')" class="hover:text-amber-400">Kontak</button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const ccPortfolioData = [
+      {
+        kategori: "Gedung & Residensial",
+        judul: "Perencanaan Struktur & DED Gedung Bertingkat",
+        ringkas: "Pemodelan struktur beton bertulang, pengecekan gaya dalam & lendutan, serta gambar kerja konstruksi.",
+        img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=700&q=80",
+        isi: "<p><strong>Tantangan:</strong> Menjaga efisiensi dimensi penampang kolom dan balok agar ruang tetap lega namun memenuhi syarat kekuatan dan daktilitas.</p><p><strong>Solusi Teknis:</strong> Evaluasi pemodelan struktur berbasis SNI serta penyusunan gambar detail penulangan dan sambungan yang jelas untuk tim pelaksana.</p>"
+      },
+      {
+        kategori: "Gedung & Residensial",
+        judul: "Desain Struktur & RAB Hunian 2 Lantai",
+        ringkas: "Perencanaan pondasi, rangka struktur, gambar kerja arsitektur/struktur, dan estimasi anggaran biaya.",
+        img: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=700&q=80",
+        isi: "<p><strong>Tantangan:</strong> Menyesuaikan kebutuhan ruang keluarga dengan anggaran pembangunan yang terukur.</p><p><strong>Solusi Teknis:</strong> Penyusunan DED terpadu dan rekapitulasi RAB per item pekerjaan untuk memudahkan kontrol biaya selama masa konstruksi.</p>"
+      },
+      {
+        kategori: "Infrastruktur & Jalan",
+        judul: "Evaluasi Perkerasan & Drainase Kawasan",
+        ringkas: "Perencanaan sistem saluran dan perkerasan untuk mendukung kelancaran akses serta pengendalian air permukaan.",
+        img: "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=700&q=80",
+        isi: "<p><strong>Tantangan:</strong> Mencegah genangan air dan kerusakan dini pada jalur akses kawasan.</p><p><strong>Solusi Teknis:</strong> Penyesuaian kemiringan saluran, dimensi tampang, dan lapisan perkerasan sesuai beban operasional.</p>"
+      }
+    ];
+
+    const ccArtikelData = [
+      {
+        kategori: "Struktur & Material",
+        judul: "Merencanakan Pondasi Rumah 2 Lantai di Tanah Lunak",
+        ringkas: "Hal teknis yang perlu diperhatikan saat memilih tipe pondasi agar penurunan bangunan tetap aman.",
+        img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=700&q=80",
+        isi: "<p>Kondisi daya dukung tanah sangat memengaruhi pemilihan sistem pondasi. Pemahaman profil tanah dan pembagian beban kolom membantu mencegah terjadinya penurunan diferensial yang merusak dinding maupun struktur.</p>"
+      },
+      {
+        kategori: "Manajemen Konstruksi & RAB",
+        judul: "Menyusun RAB & Time Schedule Proyek yang Realistis",
+        ringkas: "Hubungan antara volume pekerjaan, koefisien analisa harga satuan, dan urutan waktu pelaksanaan.",
+        img: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80",
+        isi: "<p>RAB yang akurat berawal dari perhitungan volume yang teliti berdasarkan gambar kerja terbaru, lalu diselaraskan dengan <em>time schedule</em> agar pengadaan material dan tenaga kerja berjalan efisien.</p>"
+      },
+      {
+        kategori: "Info Lapangan",
+        judul: "Sinkronisasi Gambar DED & Kondisi Lapangan (As-Built)",
+        ringkas: "Mengapa pencatatan penyesuaian di lapangan sangat penting untuk dokumen serah terima proyek.",
+        img: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=700&q=80",
+        isi: "<p>Setiap penyesuaian elevasi, utilitas, atau detail struktur saat pelaksanaan perlu didokumentasikan pada <em>as-built drawing</em> agar arsip bangunan akurat untuk pemeliharaan dan pengurusan perizinan.</p>"
+      }
+    ];
+
+    let ccSelectedPortCat = "Semua";
+    let ccSelectedArtCat = "Semua";
+
+    function ccGo(page) {
+      document.querySelectorAll("#civilcraft-brown-wrapper .cc-page-section").forEach(el => el.classList.add("hidden"));
+      const target = document.getElementById("cc-page-" + page);
+      if (target) target.classList.remove("hidden");
+
+      document.querySelectorAll("#civilcraft-brown-wrapper .cc-nav-btn").forEach(btn => {
+        const active = btn.getAttribute("data-ccnav") === page;
+        btn.className = active
+          ? "cc-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-bold bg-amber-600 text-white transition-all"
+          : "cc-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-stone-200 hover:bg-stone-800 hover:text-amber-400 transition-all";
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function ccToggleMobile() {
+      document.getElementById("cc-mobile-menu").classList.toggle("hidden");
+    }
+
+    function ccFilterPortfolio(cat) {
+      ccSelectedPortCat = cat;
+      document.querySelectorAll("#civilcraft-brown-wrapper .cc-pcat-btn").forEach(btn => {
+        const isAct = btn.getAttribute("data-ccpcat") === cat;
+        btn.className = isAct
+          ? "cc-pcat-btn px-4 py-2 rounded-xl text-sm font-bold bg-amber-700 text-white"
+          : "cc-pcat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-50 hover:text-amber-900";
+      });
+      ccRenderPortfolio();
+    }
+
+    function ccRenderPortfolio() {
+      const list = ccPortfolioData.filter(p => ccSelectedPortCat === "Semua" || p.kategori === ccSelectedPortCat);
+      const html = list.map(p => `
+        <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm hover:border-amber-600 hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <img src="${p.img}" alt="${p.judul}" class="w-full h-44 object-cover">
+            <div class="p-6">
+              <span class="inline-block bg-amber-100 text-amber-900 text-xs font-extrabold px-3 py-1 rounded-full mb-2.5">${p.kategori}</span>
+              <h3 class="cc-display text-lg font-bold text-stone-900 mb-2">${p.judul}</h3>
+              <p class="text-sm text-stone-600 leading-relaxed">${p.ringkas}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick='ccShowModal(${JSON.stringify(p.kategori)}, ${JSON.stringify(p.judul)}, ${JSON.stringify(p.isi)})' class="text-sm font-bold text-amber-800 hover:text-amber-600">
+              Lihat Studi Kasus <i class="fa-solid fa-arrow-right ml-1"></i>
+            </button>
+          </div>
+        </article>
+      `).join("");
+
+      document.getElementById("cc-portfolio-grid").innerHTML = html;
+      document.getElementById("cc-home-portfolio").innerHTML = ccPortfolioData.slice(0, 3).map(p => `
+        <article class="bg-stone-50 border border-stone-200 rounded-2xl overflow-hidden hover:border-amber-600 transition-all flex flex-col justify-between">
+          <div>
+            <img src="${p.img}" alt="${p.judul}" class="w-full h-44 object-cover">
+            <div class="p-6">
+              <span class="inline-block bg-amber-100 text-amber-900 text-xs font-extrabold px-3 py-1 rounded-full mb-2.5">${p.kategori}</span>
+              <h3 class="cc-display text-lg font-bold text-stone-900 mb-2">${p.judul}</h3>
+              <p class="text-sm text-stone-600 leading-relaxed">${p.ringkas}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick='ccShowModal(${JSON.stringify(p.kategori)}, ${JSON.stringify(p.judul)}, ${JSON.stringify(p.isi)})' class="text-sm font-bold text-amber-800 hover:text-amber-600">
+              Lihat Studi Kasus <i class="fa-solid fa-arrow-right ml-1"></i>
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function ccFilterArtikel(cat) {
+      ccSelectedArtCat = cat;
+      document.querySelectorAll("#civilcraft-brown-wrapper .cc-acat-btn").forEach(btn => {
+        const isAct = btn.getAttribute("data-ccacat") === cat;
+        btn.className = isAct
+          ? "cc-acat-btn px-4 py-2 rounded-xl text-sm font-bold bg-amber-700 text-white"
+          : "cc-acat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-50 hover:text-amber-900";
+      });
+      ccRenderArtikel();
+    }
+
+    function ccRenderArtikel() {
+      const list = ccArtikelData.filter(a => ccSelectedArtCat === "Semua" || a.kategori === ccSelectedArtCat);
+      document.getElementById("cc-artikel-grid").innerHTML = list.map(a => `
+        <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm hover:border-amber-600 hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <img src="${a.img}" alt="${a.judul}" class="w-full h-44 object-cover">
+            <div class="p-6">
+              <span class="inline-block bg-amber-100 text-amber-900 text-xs font-extrabold px-3 py-1 rounded-full mb-2.5">${a.kategori}</span>
+              <h3 class="cc-display text-lg font-bold text-stone-900 mb-2">${a.judul}</h3>
+              <p class="text-sm text-stone-600 leading-relaxed">${a.ringkas}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick='ccShowModal(${JSON.stringify(a.kategori)}, ${JSON.stringify(a.judul)}, ${JSON.stringify(a.isi)})' class="text-sm font-bold text-amber-800 hover:text-amber-600">
+              Baca Artikel <i class="fa-solid fa-arrow-right ml-1"></i>
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function ccShowModal(badge, title, htmlContent) {
+      document.getElementById("cc-modal-badge").textContent = badge;
+      document.getElementById("cc-modal-title").textContent = title;
+      document.getElementById("cc-modal-content").innerHTML = htmlContent;
+      document.getElementById("cc-modal").classList.remove("hidden");
+    }
+
+    function ccCloseModal() {
+      document.getElementById("cc-modal").classList.add("hidden");
+    }
+
+    function ccSendMessage(e) {
+      e.preventDefault();
+      document.getElementById("cc-contact-success").classList.remove("hidden");
+      e.target.reset();
+    }
+
+    ccRenderPortfolio();
+    ccRenderArtikel();
+  </script>
+</div>
